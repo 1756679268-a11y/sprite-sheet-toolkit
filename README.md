@@ -8,6 +8,10 @@ Two problems this solves, both of which are usually spent on the wrong thing:
 1. Slicing a sheet by hand and then re-slicing it every time the art changes.
 2. Frames that look "jittery" — which is almost never a slicing bug, it is a pivot bug.
 
+![Sprite sheet workbench](01-workbench.png)
+
+![Before and after: pivot fixed, no jitter](04-before-after.png)
+
 ## What's here
 
 | File | What it does |
